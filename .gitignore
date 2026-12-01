@@ -1,3 +1,4 @@
+.idea
 .codegraph
 # Puzzle inputs — AoC asks that these are not republished
 /days/*/input.txt
@@ -15,6 +16,7 @@
 /days/**/*.pyc
 /days/**/.pytest_cache/
 /days/*/solution
+/days/**/*.bun-build
 
 # .NET / Zig build artifacts
 /days/**/bin/
@@ -24,5 +26,8 @@
 /days/**/.zig-cache/
 /days/**/zig-out/
 
+# place to add notes
+tmp/
 # macOS
 .DS_Store
+
